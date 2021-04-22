@@ -1,0 +1,18 @@
+.youtube-thumb {
+   position : relative;
+   display : inline-block;
+}
+
+.youtube-thumb .watermark {
+   position : absolute;
+   left : 0;
+   top : 0;
+   width : 100% ! important;
+   height : 100% ! important;
+   filter : invert(1);
+   background-image : url("plugins.local/af_youtube_thumb/img/youtube.svg");
+   background-size : 140px;
+   background-position-y : bottom;
+   background-position-x : 320px;
+   background-repeat : no-repeat;
+}
