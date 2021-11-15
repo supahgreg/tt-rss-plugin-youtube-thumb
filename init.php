@@ -20,7 +20,7 @@ class Af_Youtube_Thumb extends Plugin {
 		return file_get_contents(__DIR__ . "/init.css");
 	}
 
-	function hook_render_enclosure($entry, $hide_images) {
+	function hook_render_enclosure($entry, $article_id, $rv) {
 
 		$url = $entry["content_url"];
 
